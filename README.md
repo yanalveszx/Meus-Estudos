@@ -1,2 +1,2 @@
-# Meus Estudos
-Repositório para os meus estudos
+# Os Meus Estudos
+Uma pasta onde ireitestar e publicar minhas ações de Python !!
